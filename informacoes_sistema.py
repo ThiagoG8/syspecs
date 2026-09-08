@@ -5,16 +5,20 @@ from time import strftime
 print("==========SySpecs==========")
 
 while True:
-  print("\nMenu")
-  print("1. informações básicas")
-  print("2. Informações do sistema operacional")
-  print("3. Informações do Python")
-  print("4. Arquitetura")
-  print("5. Processador")
-  print("6. Usuário")
-  print("7. Data e hora")
-  print("8. Resumo completo")
-  print("9. Sair")
+  opcoes = [
+    "informações básicas",
+    "Informações do sistema operacional",
+    "Informações do Python",
+    "Arquitetura",
+    "Processador",
+    "Usuário",
+    "Data e hora",
+    "Resumo completo",
+    "Sair"
+  ]
+
+  for indice, opcao in enumerate(opcoes, start=1):
+    print(f"{indice}. {opcao}")
 
   opcao = int(input("Opção: "))
 
